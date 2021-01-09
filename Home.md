@@ -1,13 +1,9 @@
-# Welcome to the LuaPluginSupport wiki!
+# Welcome to the ScriptSupport wiki!
 
-This comprehensive guide will be your entry into minestom development through lua plugins.
+This comprehensive guide will be your entry into minestom development through scripting plugins.
 
 If you have little to no experience with coding in general, start here.
 
-If you have worked with lua before yet not with minestom, start here.
+This wiki will use examples from the [LuaMinestom](https://github.com/KrystilizeNevaDies/LuaMinestom) scripting language API.
 
-If you have worked with minestom before yet not with lua, start here.
-
-If you have a lot of experience with minestom and lua but need help closing the gap, start here.
-
-If you are confused on where to start, ask Krystilize#7980 on discord for help.
+Start Here
